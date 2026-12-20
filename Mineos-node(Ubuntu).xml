@@ -26,7 +26,6 @@ Ubuntu, latest commit By Hexparrot&#xD;
   <Category/>
   <WebUI>https://[IP]:[PORT:8443]</WebUI>
   <TemplateURL/>
-  <Icon>http://vignette2.wikia.nocookie.net/lotr-minecraft-mod-exiles/images/f/f2/Minecraft_server_setup.png/revision/latest?cb=20160911172557</Icon>
   <ExtraParams/>
   <DateInstalled>1490452142</DateInstalled>
   <Description>MineOS is a server front-end to ease managing Minecraft administrative tasks. This iteration using Node.js aims to enhance previous MineOS scripts (Python-based), by leveraging the event-triggering, asyncronous model of Node.JS and websockets.[br]&#xD;

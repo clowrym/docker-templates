@@ -25,7 +25,7 @@ VERY IMPORTANT:[br]
 <Category>MediaServer:Other</Category>
 <WebUI/>
 <TemplateURL/>
-<Icon>http://i.imgur.com/zn0eOhH.png</Icon>
+<Icon>https://raw.githubusercontent.com/clowrym/docker-templates/master/Icons/minecraftpe-nukkit-icon.png</Icon>
 <ExtraParams>-ti</ExtraParams>
 <DateInstalled>1489080522</DateInstalled>
 <Description>
